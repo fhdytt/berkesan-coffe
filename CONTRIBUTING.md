@@ -80,18 +80,7 @@ main        → Production (live di berkesan-coffe.vercel.app)
 
 ---
 
-## 4. Setting Rekomendasi di GitHub
-
-Dilakukan oleh **Fahmi (Lead)** di `Settings → Branches → Add branch protection rule` untuk **`main`** dan **`dev`**:
-1. Centang **Require a pull request before merging**.
-2. Centang **Require approvals** (minimal `1` reviewer).
-3. Nonaktifkan **Allow force pushes** dan **Allow deletions**.
-
-*(Untuk `vercel.json` saat migrasi ke React SPA nanti: pastikan ada rewrite fallback ke `/index.html` agar reload di halaman seperti `/admin`, `/login`, `/order` tidak 404 di Vercel.)*
-
----
-
-## 5. Panduan Persiapan & Penginstalan (Wajib Seragam Semua Anggota)
+## 4. Panduan Persiapan & Penginstalan 
 
 Ikuti langkah ini agar versi tools, dependency, dan konfigurasi di laptop semua anggota tim sama persis.
 
@@ -152,7 +141,7 @@ Buka URL lokal yang muncul di terminal untuk mengetes tampilan sebelum membuat P
 
 ---
 
-## 6. Alur Kerja Harian Tim
+## 5. Alur Kerja Harian Tim
 
 Sebelum mulai coding atau membuat branch baru:
 
@@ -195,7 +184,7 @@ Gunakan prefix sederhana agar riwayat Git rapi:
 
 ---
 
-## 7. Sinkronisasi dengan Branch `dev` Terbaru
+## 6. Sinkronisasi dengan Branch `dev` Terbaru
 
 Jika ada PR anggota lain yang sudah masuk ke `dev`, tarik pembaruan agar branch lokal tidak terlalu tertinggal:
 
@@ -210,7 +199,7 @@ Selesaikan konflik (jika ada) di lokal sebelum push ulang.
 
 ---
 
-## 8. Catatan Integrasi Backend (Railway)
+## 7. Catatan Integrasi Backend (Railway)
 
 - Base URL backend: `https://sublime-laughter-production.up.railway.app` (di versi React, disarankan disimpan di environment variable `VITE_API_URL` atau `NEXT_PUBLIC_API_URL`).
 - Backend sudah mengizinkan origin `*.vercel.app` di konfigurasi CORS, sehingga Preview URL Vercel tetap dapat mengakses API.
