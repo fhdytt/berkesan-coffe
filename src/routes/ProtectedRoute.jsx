@@ -1,17 +1,10 @@
 import { Navigate } from 'react-router-dom'
+import { useAuth } from '../context/AuthContext'
 
 export default function ProtectedRoute({ allowedRoles = [], children }) {
-  const token = localStorage.getItem('token')
-  const rawUser = localStorage.getItem('user')
+  const { isAuthenticated, user } = useAuth()
 
-  let user = null
-  try {
-    user = rawUser ? JSON.parse(rawUser) : null
-  } catch {
-    user = null
-  }
-
-  if (!token || !user) {
+  if (!isAuthenticated) {
     return <Navigate to="/login" replace />
   }
 
