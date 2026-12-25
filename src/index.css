@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #f7facc;
+  --color-lime: #bfc56b;
+  --color-forest: #63773c;
+  --color-brown: #836527;
+  --color-dark: #050503;
+}
+
+@layer base {
+  html,
+  body {
+    overflow-x: hidden;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}

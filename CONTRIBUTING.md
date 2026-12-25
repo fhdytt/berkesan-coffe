@@ -125,7 +125,7 @@ npm install
 ### D. Setup Environment Variable Lokal
 Setelah fondasi React tersedia di `dev`, buat file `.env.local` di root folder `berkesan-coffe` (jangan di-commit ke GitHub):
 ```env
-VITE_API_URL=https://sublime-laughter-production.up.railway.app
+VITE_API_URL=(NAMA API)
 ```
 *(Sesuaikan nama prefix variable jika nanti bundler yang dipakai berbeda, misalnya `NEXT_PUBLIC_API_URL`.)*
 
